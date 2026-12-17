@@ -54,6 +54,11 @@ def get_valid_choice(message, options, error_message):
     ).execute()
     return options.index(choice) + 1
 
+# CHOISIR UNE DIFFICULTE
+# def get_difficulty_choice(difficultes):
+    # Construire la liste des noms des difficultes
+    # Demander un choix valide parmi ces noms
+    # Retourner la difficulte choisie
 
 def is_valid(choice, options):
 

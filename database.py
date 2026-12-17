@@ -25,6 +25,18 @@ def recuperer_persos_db(db):
 def recuperer_monstres_db(db):
     return list(db["monsters"].find())
 
+# RECUPERER LES DIFFICULTES
+# def recuperer_difficultes_db(db):
+    # Lire toutes les difficultes de la collection difficulty
+
+# RECUPERER LES VAGUES
+# def recuperer_vagues_db(db):
+    # Lire toutes les vagues de la collection vagues
+    # Trier les vagues par numero croissant
+
+# RECUPERER LES MONSTRES D'UNE VAGUE
+# def recuperer_vague_monsters_db(db, numero_vague):
+    # Lire les lignes de vague_monsters de cette vague
 
 def est_nom_unique(nom, db):
     if db["scores"].find_one({"player_name": nom}):
@@ -38,16 +50,3 @@ def enregistrer_score(db, score):
 
 def get_score_db(db):
     return list(db.scores.find())
-
-# RECUPERER LES DIFFICULTES
-# def recuperer_difficultes_db(db):
-    # Lire toutes les difficultes de la collection difficulty
-
-# RECUPERER LES VAGUES
-# def recuperer_vagues_db(db):
-    # Lire toutes les vagues de la collection vagues
-    # Trier les vagues par numero croissant
-
-# RECUPERER LES MONSTRES D'UNE VAGUE
-# def recuperer_vague_monsters_db(db, numero_vague):
-    # Lire les lignes de vague_monsters de cette vague
