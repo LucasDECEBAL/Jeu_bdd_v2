@@ -117,22 +117,16 @@ def monstre_attaque_equipe(monstre, equipe):
     # Retourner la liste d'evenements
 
 
-# lancer vague (equipe, monstre)
-# 	Boucle tant que monstre et equipe sont en vie
-# 		recuperer liste des membres de l'equipe en vie
-# 		equipe attaque monstre
-# 			Pour chaque membre de l'equipe en vie
-# 				attaque monstre
-# 		monstre attaque equipe
-# 			selectionner une cible
-# 			attaquer cible
-# 		afficher les evenements du tour
-# 			Afficher Etat des entites
-# 				Afficher equipe
-# 				Afficher Monstre
-# 			Affiche les evenements
-# 			Afficher Etat des entites
-# 	retourner est equipe en vie ?
+# LANCER UNE VAGUE
+# def lancer_vague(joueur, equipe, monstres):
+    # Repeter tant que l'equipe est en vie et que la vague est en vie
+        # Recuperer les membres de l'equipe en vie
+        # Choisir le premier monstre en vie comme cible
+        # Faire attaquer l'equipe sur ce monstre
+        # Faire attaquer les monstres en vie sur l'equipe
+        # Afficher les evenements du tour
+    # Retourner vrai si l'equipe est en vie
+
 def lancer_vague(joueur, equipe, monstre):
     while est_entite_en_vie(monstre) and est_equipe_en_vie(equipe):
         # TODO: Affichage RICH
