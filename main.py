@@ -1,7 +1,7 @@
 from database import close_db, connect_db
-from jeu import lancer_jeu
+from game import lancer_jeu
 from leaderboard import afficher_leaderboard
-from menu import get_menu_choice
+from ui import get_menu_choice
 
 
 def lancer_processus(choice, db):

@@ -1,7 +1,8 @@
 from time import sleep
 
-from constantes import TOP_SCORES_COUNT
 from database import get_score_db
+
+TOP_SCORES_COUNT = 3
 
 
 # 		2 : Afficher LeaderBoard (DB)

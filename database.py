@@ -2,8 +2,7 @@ import os
 
 import pymongo
 
-from constantes import DB_NAME
-
+DB_NAME = "game_db"
 
 # Ouvrir DB
 client = pymongo.MongoClient(os.getenv("MONGO_URL"))

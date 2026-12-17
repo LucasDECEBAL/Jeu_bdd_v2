@@ -1,6 +1,7 @@
-from constantes import TEAM_SIZE
 from database import recuperer_persos_db
-from menu import error_message_choice, get_valid_choice
+from ui import error_message_choice, get_valid_choice
+
+TEAM_SIZE = 3
 
 
 def est_equipe_complete(equipe):
