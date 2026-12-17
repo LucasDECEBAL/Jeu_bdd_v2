@@ -2,10 +2,11 @@ import os
 
 import pymongo
 
-DB_NAME = "game_db"
+MONGO_URL = os.getenv("MONGO_URL", "mongodb://localhost:27017")
+DB_NAME = os.getenv("MONGO_DB", "game_db")
 
 # Ouvrir DB
-client = pymongo.MongoClient(os.getenv("MONGO_URL"))
+client = pymongo.MongoClient(MONGO_URL)
 
 
 def connect_db():
