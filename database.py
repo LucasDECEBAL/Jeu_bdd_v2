@@ -1,19 +1,40 @@
-# Importer le client MongoDB
 import os
 
-from pymongo import MongoClient
+import pymongo
+
+from constantes import DB_NAME
 
 
-def database_name():
-    return os.environ.get("MONGODB_DB", "jeu_video")
+# Ouvrir DB
+client = pymongo.MongoClient(os.getenv("MONGO_URL"))
 
 
-def create_client():
-    uri = os.environ.get("MONGODB_URI", "mongodb://127.0.0.1:27017/")
-    return MongoClient(
-        uri,
-        connect=False,
-        serverSelectionTimeoutMS=5000,
-        connectTimeoutMS=5000,
-        socketTimeoutMS=5000,
-    )
+def connect_db():
+    db = client[DB_NAME]
+    return db
+
+
+def close_db():
+    client.close()
+
+
+def recuperer_persos_db(db):
+    return list(db["characters"].find())
+
+
+def recuperer_monstres_db(db):
+    return list(db["monsters"].find())
+
+
+def est_nom_unique(nom, db):
+    if db["scores"].find_one({"player_name": nom}):
+        return False
+    return True
+
+
+def enregistrer_score(db, score):
+    db.scores.insert_one(score)
+
+
+def get_score_db(db):
+    return list(db.scores.find())
