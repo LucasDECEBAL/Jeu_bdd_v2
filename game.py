@@ -68,6 +68,54 @@ def monstre_attaque_equipe(monstre, equipe):
                        "monster": copy_entity(monstre), "team": copy_team(equipe)})
     return evenements
 
+# APPLIQUER LA DIFFICULTE A UN MONSTRE
+# def appliquer_difficulte(monstre, difficulte):
+    # Copier le monstre
+    # Multiplier ses PV par hp_multiplier
+    # Multiplier son attaque par attack_multiplier
+    # Multiplier sa defense par defense_multiplier
+    # Retourner le monstre modifie
+
+# TROUVER UN MONSTRE PAR SON NOM
+# def trouver_monstre(monstres, nom_monstre):
+    # Parcourir les monstres
+        # Si le nom du monstre correspond
+            # Retourner le monstre
+    # Retourner None
+
+# CHARGER LES MONSTRES D'UNE VAGUE
+# def charger_monstres_vague(db, numero_vague, difficulte):
+    # Recuperer tous les monstres de la base
+    # Recuperer la composition de la vague
+    # Creer une liste vide de monstres
+    # Pour chaque ligne de composition
+        # Trouver le monstre correspondant au nom
+        # Repeter quantity fois
+            # Ajouter une copie du monstre avec la difficulte
+    # Retourner la liste des monstres
+
+# VERIFIER SI LA VAGUE EST EN VIE
+# def est_vague_en_vie(monstres):
+    # Parcourir les monstres
+        # Si un monstre est en vie
+            # Retourner True
+    # Retourner False
+
+# CHOISIR LE PREMIER MONSTRE EN VIE
+# def choisir_premier_monstre_en_vie(monstres):
+    # Parcourir les monstres
+        # Si le monstre est en vie
+            # Retourner le monstre
+    # Retourner None
+
+# FAIRE ATTAQUER LES MONSTRES
+# def monstres_attaquent_equipe(monstres, equipe):
+    # Creer une liste vide d'evenements
+    # Pour chaque monstre
+        # Si le monstre est en vie et l'equipe est en vie
+            # Ajouter les evenements de l'attaque du monstre
+    # Retourner la liste d'evenements
+
 
 # lancer vague (equipe, monstre)
 # 	Boucle tant que monstre et equipe sont en vie
