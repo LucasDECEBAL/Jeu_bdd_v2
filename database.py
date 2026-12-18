@@ -38,6 +38,19 @@ def recuperer_monstres_db(db):
 # def recuperer_vague_monsters_db(db, numero_vague):
     # Lire les lignes de vague_monsters de cette vague
 
+# RECUPERER UN EFFET D'OBJET
+# def recuperer_effet_db(db, nom_effet):
+    # Lire l'effet dont le nom correspond dans item_effects
+    # Retourner l'effet trouve ou None
+
+# RECUPERER LES OBJETS
+# def recuperer_items_db(db):
+    # Lire tous les objets de la collection items
+
+# RECUPERER LES DROPS D'UN MONSTRE
+# def recuperer_monster_drops_db(db, nom_monstre):
+    # Lire les lignes de monster_drops pour ce monstre
+
 def est_nom_unique(nom, db):
     if db["scores"].find_one({"player_name": nom}):
         return False
