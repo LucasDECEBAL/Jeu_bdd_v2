@@ -1,5 +1,12 @@
 from database import est_nom_unique
 
+# INITIALISER LE JOUEUR
+# class Joueur:
+#     def __init__(self, name):
+        # Enregistrer le nom du joueur
+        # Initialiser le score du joueur a 0
+        # Initialiser le numero de vague actuelle a 0
+        # Initialiser l'inventaire du joueur avec une liste vide
 
 class Joueur:
     def __init__(self, name):
