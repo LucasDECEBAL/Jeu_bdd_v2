@@ -69,6 +69,15 @@ def infliger_degats(atk, defn):
     # Demander un choix valide parmi les options
     # Retourner le monstre correspondant au choix
 
+# ATTAQUER LES MONSTRES AVEC L'EQUIPE
+# def equipe_attaque_monstre(membres_en_vie, monstres):
+    # Creer une liste vide d'evenements
+    # Pour chaque membre de l'equipe en vie
+        # Si la vague est encore en vie
+            # Choisir une cible parmi les monstres en vie
+            # Infliger les degats du membre a la cible
+            # Ajouter l'evenement avec l'equipe et le monstre cible copies
+    # Retourner la liste d'evenements
 
 def equipe_attaque_monstre(membres_en_vie, monstre):
     evenements = []
@@ -122,13 +131,6 @@ def monstre_attaque_equipe(monstre, equipe):
             # Retourner True
     # Retourner False
 
-# CHOISIR LE PREMIER MONSTRE EN VIE
-# def choisir_premier_monstre_en_vie(monstres):
-    # Parcourir les monstres
-        # Si le monstre est en vie
-            # Retourner le monstre
-    # Retourner None
-
 # FAIRE ATTAQUER LES MONSTRES
 # def monstres_attaquent_equipe(monstres, equipe):
     # Creer une liste vide d'evenements
@@ -142,8 +144,7 @@ def monstre_attaque_equipe(monstre, equipe):
 # def lancer_vague(joueur, equipe, monstres):
     # Repeter tant que l'equipe est en vie et que la vague est en vie
         # Recuperer les membres de l'equipe en vie
-        # Choisir le premier monstre en vie comme cible
-        # Faire attaquer l'equipe sur ce monstre
+        # Faire attaquer chaque membre sur la cible choisie
         # Faire attaquer les monstres en vie sur l'equipe
         # Afficher les evenements du tour
     # Retourner vrai si l'equipe est en vie
