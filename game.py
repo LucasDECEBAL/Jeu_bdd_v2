@@ -144,6 +144,19 @@ def lancer_vague(joueur, equipe, monstre):
     return est_equipe_en_vie(equipe)
 
 
+# LANCER LE COMBAT A MORT
+# def lancer_combat_a_mort(db, joueur, equipe, difficulte):
+    # Recuperer les vagues triees par numero
+    # Pour chaque vague
+        # Mettre a jour le numero de vague actuel
+        # Charger les monstres de la vague avec la difficulte
+        # Lancer la vague
+        # Si l'equipe est morte
+            # Afficher la fin de la partie
+            # Retourner le numero de vague actuel
+    # Afficher la victoire
+    # Retourner le nombre de vagues
+
 def lancer_combat_a_mort(db, joueur, equipe):
     monstres = recuperer_monstres_db(db)
     joueur.actual_wave = 1
@@ -154,6 +167,30 @@ def lancer_combat_a_mort(db, joueur, equipe):
             joueur.actual_wave += 1
     return joueur.actual_wave
 
+
+# CHOISIR UNE DIFFICULTE
+# def choisir_difficulte(db):
+    # Recuperer les difficultes de la base
+    # Demander le choix d'une difficulte
+    # Retourner la difficulte choisie
+
+# JOUER LES PARTIES
+# def jouer_parties(db, joueur, difficulte):
+    # Repeter
+        # Creer l'equipe
+        # Lancer le combat a mort avec la difficulte
+        # Mettre a jour le score du joueur
+        # Afficher le score du joueur
+        # Afficher le leaderboard avec le joueur
+        # Si le joueur ne veut pas rejouer
+            # Sortir
+
+# LANCER LE JEU
+# def lancer_jeu(db):
+    # Demander le nom du joueur
+    # Demander la difficulte
+    # Jouer les parties
+    # Enregistrer le score du joueur
 
 def lancer_jeu(db):
     joueur = creer_joueur(db)
