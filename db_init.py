@@ -25,6 +25,22 @@ COLLECTIONS = (
 # Chaque ligne contient : wave_number, monster_name, quantity
 # WAVE_MONSTERS = []
 
+# RARETES
+# Chaque rarete contient : name, color
+# RARITIES = []
+
+# EFFETS D'OBJETS
+# Chaque effet contient : name, stat, value
+# ITEM_EFFECTS = []
+
+# OBJETS
+# Chaque objet contient : name, item_type, rarity, effect_name, consumable
+# ITEMS = []
+
+# DROPS DE MONSTRES
+# Chaque drop contient : monster_name, item_name, drop_rate
+# MONSTER_DROPS = []
+
 def creer_collections(db):
     collections_existantes = set(db.list_collection_names())
     for nom_collection in COLLECTIONS:
@@ -76,11 +92,31 @@ def initialiser_collection(db_cible, db_source, nom_collection):
     # Parcourir la liste WAVE_MONSTERS
     # Inserer chaque ligne si le couple wave_number et monster_name n'existe pas deja dans vague_monsters
 
+# INITIALISER LES RARETES
+# def initialiser_rarities(db):
+    # Inserer chaque rarete de RARITIES si son nom n'existe pas deja dans rarities
+
+# INITIALISER LES EFFETS D'OBJETS
+# def initialiser_item_effects(db):
+    # Inserer chaque effet de ITEM_EFFECTS si son nom n'existe pas deja dans item_effects
+
+# INITIALISER LES OBJETS
+# def initialiser_items(db):
+    # Inserer chaque objet de ITEMS si son nom n'existe pas deja dans items
+
+# INITIALISER LES DROPS DE MONSTRES
+# def initialiser_monster_drops(db):
+    # Inserer chaque drop de MONSTER_DROPS si le couple monster_name et item_name n'existe pas deja dans monster_drops
+
 # INITIALISER LES DONNEES DE REFERENCE
 # def initialiser_donnees(db):
     # Initialiser les difficultes dans game_db
     # Initialiser les vagues dans game_db
     # Initialiser les compositions de vagues dans game_db
+    # Initialiser les raretes dans game_db
+    # Initialiser les effets d'objets dans game_db
+    # Initialiser les objets dans game_db
+    # Initialiser les drops de monstres dans game_db
 
 # INITIALISER LA BASE game_db
 # def main():
