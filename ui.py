@@ -72,6 +72,29 @@ def is_valid(choice, options):
 
     return True
 
+# CHOISIR UN OBJET DANS L'INVENTAIRE
+# def get_inventory_choice(inventaire):
+    # Construire la liste des options avec le nom et la rarete des objets
+    # Ajouter l'option "Retour"
+    # Demander un choix valide parmi ces options
+    # Si l'option "Retour" est choisie
+        # Retourner None
+    # Retourner l'objet correspondant au choix
+
+# CHOISIR UN PERSONNAGE DE L'EQUIPE
+# def get_team_member_choice(equipe):
+    # Construire la liste des options avec le nom et les statistiques des membres
+    # Demander un choix valide parmi ces options
+    # Retourner le membre correspondant au choix
+
+# AFFICHER LE BUTIN
+# def afficher_butin(objets):
+    # Si la liste des objets est vide
+        # Afficher "Aucun objet trouve"
+        # Sortir
+    # Afficher "Butin :"
+    # Pour chaque objet
+        # Afficher le nom et la rarete de l'objet
 
 def get_menu_choice():
     message = create_menu_message()
