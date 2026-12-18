@@ -48,6 +48,27 @@ def infliger_degats(atk, defn):
     defn["hp"] = max(defn["hp"] - degats, 0)
     return f"{atk['name']} inflige {degats} degats a {defn['name']}"
 
+# CALCULER LES DEGATS PROJETES
+# def calculer_degats_projetes(attaquant, cible):
+    # Soustraire la defense de la cible a l'attaque de l'attaquant
+    # Si les degats sont inferieurs a 1
+        # Retourner 1
+    # Retourner les degats
+
+# CREER L'OPTION DE CIBLE
+# def creer_option_cible(attaquant, monstre):
+    # Calculer les degats projetes de l'attaquant sur le monstre
+    # Construire un texte avec le nom du monstre, ses PV et les degats projetes
+    # Retourner ce texte
+
+# CHOISIR UNE CIBLE
+# def choisir_cible(attaquant, monstres):
+    # Recuperer les monstres encore en vie
+    # Construire la liste des options avec creer_option_cible
+    # Construire le message de choix avec le nom de l'attaquant
+    # Demander un choix valide parmi les options
+    # Retourner le monstre correspondant au choix
+
 
 def equipe_attaque_monstre(membres_en_vie, monstre):
     evenements = []
